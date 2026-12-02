@@ -107,6 +107,12 @@
         "url": "https://outlook.cloud.microsoft/mail/",
         "icon": "mail",
         "colour": "#0078d4"
+      },
+      {
+        "title": "Label Creator",
+        "url": "https://sites.google.com/alwayprimaryschool.co.uk/staff/label-creator",
+        "icon": "pencil",
+        "colour": "#db2777"
       }
 
     ],
